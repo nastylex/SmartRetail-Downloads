@@ -1,9 +1,7 @@
 # Smart Retail Uganda
 
-[Download the Android pilot (SmartRetail-Uganda.apk)](https://github.com/nastylex/SmartRetail-Downloads/raw/refs/heads/main/SmartRetail-Uganda.apk)
+[Use Smart Retail online](https://smartretail-uganda.vercel.app/) · [Download the online app for Android](https://smartretail-uganda.vercel.app/SmartRetail-Online.apk)
 
-For Android 9 or later with an up-to-date Android System WebView.
+The Android download now opens the online business account. Requires Android 9 or later, a browser and internet access. Install separately from the earlier offline pilot. Existing device records are not uploaded. Keep the old app installed until any records you need have been copied.
 
-Use sample records for testing. This pilot stores business data on your phone. It has no backup or passcode recovery. Uninstalling the app or clearing its data erases your records.
-
-APK SHA-256 `1ffb4b8302843e4b453c455c7938cc59ed6b4af17ca67dfe7cdb8070a6d93267`
+SHA-256 for the online APK: `59c6135fd3433f8f0c5fc64a47a4241d587d7d7a741e89199bf432c45d6e585d`
